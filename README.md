@@ -423,7 +423,7 @@ You should now have a service called **wolapi** running that will start on boot.
 
 ## Final Thoughts
 
-> There are may be **many ways** to power on your devices when you are not at home, but we developed **our own solution** for this task that just works and **_provides a high security while having full control over it_**.
+> There may be **many ways** to power on your devices when you are not at home, but we developed **our own solution** for this task that just works and **_provides a high security while having full control over it_**.
 
 ## Sources & Inspirations
 
